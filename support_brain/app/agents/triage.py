@@ -36,14 +36,14 @@ def triage(ticket_id: str, ticket_text: str, store: ContextStore) -> TriageResul
             match = hit.fix
         )
     else:
-        store.log_trace(
-            ticket_id,
-            "triage_search",
-            {
-                "query": ticket_text,
-                "route": "investigate"
-            }
-        )
+        # store.log_trace(
+        #     ticket_id,
+        #     "triage_search",
+        #     {
+        #         "query": ticket_text,
+        #         "route": "investigate"
+        #     }
+        # )
         return TriageResult(
             route = "investigate",
             score = hits[0].score if hits else 0.0,
