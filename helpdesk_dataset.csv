@@ -1,0 +1,1001 @@
+ticket_id,category,priority,issue_description,resolution,status
+TKT0001,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0002,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0003,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0004,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0005,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0006,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0007,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0008,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0009,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0010,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0011,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0012,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0013,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0014,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0015,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0016,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0017,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0018,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0019,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0020,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0021,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0022,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0023,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0024,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0025,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0026,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0027,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0028,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0029,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0030,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0031,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0032,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0033,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0034,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0035,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0036,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0037,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0038,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0039,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0040,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0041,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0042,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0043,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0044,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0045,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0046,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0047,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0048,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0049,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0050,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0051,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0052,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0053,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0054,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0055,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0056,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0057,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0058,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0059,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0060,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0061,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0062,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0063,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0064,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0065,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0066,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0067,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0068,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0069,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0070,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0071,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0072,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0073,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0074,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0075,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0076,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0077,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0078,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0079,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0080,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0081,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0082,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0083,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0084,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0085,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0086,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0087,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0088,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0089,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0090,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0091,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0092,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0093,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0094,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0095,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0096,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0097,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0098,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0099,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0100,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0101,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0102,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0103,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0104,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0105,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0106,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0107,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0108,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0109,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0110,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0111,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0112,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0113,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0114,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0115,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0116,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0117,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0118,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0119,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0120,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0121,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0122,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0123,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0124,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0125,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0126,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0127,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0128,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0129,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0130,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0131,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0132,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0133,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0134,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0135,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0136,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0137,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0138,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0139,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0140,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0141,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0142,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0143,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0144,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0145,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0146,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0147,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0148,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0149,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0150,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0151,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0152,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0153,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0154,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0155,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0156,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0157,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0158,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0159,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0160,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0161,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0162,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0163,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0164,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0165,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0166,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0167,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0168,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0169,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0170,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0171,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0172,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0173,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0174,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0175,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0176,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0177,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0178,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0179,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0180,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0181,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0182,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0183,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0184,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0185,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0186,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0187,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0188,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0189,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0190,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0191,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0192,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0193,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0194,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0195,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0196,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0197,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0198,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0199,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0200,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0201,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0202,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0203,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0204,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0205,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0206,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0207,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0208,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0209,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0210,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0211,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0212,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0213,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0214,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0215,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0216,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0217,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0218,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0219,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0220,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0221,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0222,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0223,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0224,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0225,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0226,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0227,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0228,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0229,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0230,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0231,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0232,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0233,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0234,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0235,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0236,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0237,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0238,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0239,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0240,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0241,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0242,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0243,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0244,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0245,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0246,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0247,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0248,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0249,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0250,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0251,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0252,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0253,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0254,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0255,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0256,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0257,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0258,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0259,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0260,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0261,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0262,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0263,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0264,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0265,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0266,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0267,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0268,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0269,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0270,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0271,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0272,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0273,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0274,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0275,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0276,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0277,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0278,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0279,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0280,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0281,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0282,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0283,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0284,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0285,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0286,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0287,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0288,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0289,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0290,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0291,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0292,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0293,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0294,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0295,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0296,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0297,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0298,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0299,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0300,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0301,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0302,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0303,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0304,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0305,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0306,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0307,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0308,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0309,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0310,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0311,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0312,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0313,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0314,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0315,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0316,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0317,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0318,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0319,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0320,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0321,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0322,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0323,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0324,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0325,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0326,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0327,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0328,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0329,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0330,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0331,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0332,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0333,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0334,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0335,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0336,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0337,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0338,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0339,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0340,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0341,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0342,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0343,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0344,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0345,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0346,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0347,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0348,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0349,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0350,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0351,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0352,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0353,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0354,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0355,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0356,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0357,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0358,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0359,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0360,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0361,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0362,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0363,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0364,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0365,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0366,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0367,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0368,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0369,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0370,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0371,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0372,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0373,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0374,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0375,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0376,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0377,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0378,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0379,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0380,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0381,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0382,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0383,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0384,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0385,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0386,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0387,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0388,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0389,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0390,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0391,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0392,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0393,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0394,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0395,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0396,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0397,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0398,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0399,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0400,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0401,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0402,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0403,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0404,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0405,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0406,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0407,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0408,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0409,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0410,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0411,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0412,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0413,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0414,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0415,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0416,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0417,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0418,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0419,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0420,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0421,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0422,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0423,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0424,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0425,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0426,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0427,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0428,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0429,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0430,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0431,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0432,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0433,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0434,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0435,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0436,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0437,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0438,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0439,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0440,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0441,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0442,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0443,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0444,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0445,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0446,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0447,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0448,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0449,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0450,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0451,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0452,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0453,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0454,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0455,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0456,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0457,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0458,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0459,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0460,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0461,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0462,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0463,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0464,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0465,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0466,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0467,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0468,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0469,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0470,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0471,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0472,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0473,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0474,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0475,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0476,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0477,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0478,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0479,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0480,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0481,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0482,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0483,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0484,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0485,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0486,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0487,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0488,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0489,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0490,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0491,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0492,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0493,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0494,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0495,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0496,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0497,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0498,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0499,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0500,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0501,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0502,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0503,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0504,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0505,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0506,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0507,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0508,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0509,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0510,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0511,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0512,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0513,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0514,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0515,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0516,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0517,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0518,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0519,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0520,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0521,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0522,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0523,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0524,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0525,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0526,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0527,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0528,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0529,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0530,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0531,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0532,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0533,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0534,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0535,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0536,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0537,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0538,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0539,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0540,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0541,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0542,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0543,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0544,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0545,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0546,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0547,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0548,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0549,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0550,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0551,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0552,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0553,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0554,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0555,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0556,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0557,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0558,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0559,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0560,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0561,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0562,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0563,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0564,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0565,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0566,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0567,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0568,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0569,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0570,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0571,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0572,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0573,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0574,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0575,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0576,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0577,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0578,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0579,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0580,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0581,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0582,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0583,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0584,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0585,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0586,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0587,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0588,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0589,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0590,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0591,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0592,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0593,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0594,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0595,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0596,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0597,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0598,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0599,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0600,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0601,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0602,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0603,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0604,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0605,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0606,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0607,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0608,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0609,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0610,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0611,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0612,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0613,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0614,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0615,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0616,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0617,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0618,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0619,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0620,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0621,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0622,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0623,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0624,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0625,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0626,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0627,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0628,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0629,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0630,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0631,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0632,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0633,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0634,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0635,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0636,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0637,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0638,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0639,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0640,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0641,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0642,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0643,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0644,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0645,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0646,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0647,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0648,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0649,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0650,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0651,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0652,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0653,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0654,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0655,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0656,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0657,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0658,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0659,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0660,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0661,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0662,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0663,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0664,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0665,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0666,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0667,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0668,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0669,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0670,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0671,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0672,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0673,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0674,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0675,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0676,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0677,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0678,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0679,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0680,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0681,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0682,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0683,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0684,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0685,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0686,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0687,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0688,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0689,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0690,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0691,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0692,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0693,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0694,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0695,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0696,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0697,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0698,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0699,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0700,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0701,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0702,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0703,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0704,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0705,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0706,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0707,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0708,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0709,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0710,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0711,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0712,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0713,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0714,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0715,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0716,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0717,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0718,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0719,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0720,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0721,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0722,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0723,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0724,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0725,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0726,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0727,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0728,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0729,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0730,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0731,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0732,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0733,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0734,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0735,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0736,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0737,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0738,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0739,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0740,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0741,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0742,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0743,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0744,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0745,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0746,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0747,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0748,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0749,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0750,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0751,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0752,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0753,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0754,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0755,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0756,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0757,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0758,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0759,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0760,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0761,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0762,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0763,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0764,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0765,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0766,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0767,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0768,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0769,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0770,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0771,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0772,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0773,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0774,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0775,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0776,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0777,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0778,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0779,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0780,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0781,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0782,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0783,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0784,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0785,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0786,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0787,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0788,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0789,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0790,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0791,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0792,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0793,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0794,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0795,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0796,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0797,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0798,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0799,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0800,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0801,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0802,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0803,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0804,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0805,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0806,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0807,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0808,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0809,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0810,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0811,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0812,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0813,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0814,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0815,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0816,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0817,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0818,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0819,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0820,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0821,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0822,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0823,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0824,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0825,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0826,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0827,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0828,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0829,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0830,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0831,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0832,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0833,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0834,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0835,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0836,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0837,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0838,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0839,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0840,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0841,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0842,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0843,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0844,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0845,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0846,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0847,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0848,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0849,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0850,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0851,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0852,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0853,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0854,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0855,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0856,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0857,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0858,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0859,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0860,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0861,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0862,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0863,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0864,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0865,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0866,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0867,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0868,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0869,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0870,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0871,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0872,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0873,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0874,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0875,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0876,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0877,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0878,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0879,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0880,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0881,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0882,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0883,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0884,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0885,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0886,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0887,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0888,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0889,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0890,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0891,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0892,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0893,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0894,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0895,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0896,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0897,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0898,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0899,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0900,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0901,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0902,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0903,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0904,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0905,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0906,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0907,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0908,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0909,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0910,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0911,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0912,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0913,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0914,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0915,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0916,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0917,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0918,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0919,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0920,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0921,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0922,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0923,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0924,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0925,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0926,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0927,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0928,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0929,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0930,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0931,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0932,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0933,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0934,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0935,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0936,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0937,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0938,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0939,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0940,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0941,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0942,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0943,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0944,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0945,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0946,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0947,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0948,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0949,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0950,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0951,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0952,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0953,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0954,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0955,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0956,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0957,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0958,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0959,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0960,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0961,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0962,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0963,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0964,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0965,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0966,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0967,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0968,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0969,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0970,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0971,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0972,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0973,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0974,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0975,Access,High,Jira access denied,Grant missing permissions,Resolved
+TKT0976,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0977,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0978,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0979,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0980,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0981,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0982,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0983,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0984,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT0985,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0986,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0987,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0988,Printer,Low,Printer not responding,Restart print spooler,Resolved
+TKT0989,Access,High,Confluence page access denied,Grant missing permissions,Resolved
+TKT0990,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0991,VPN,High,VPN login failed after password reset,Reset VPN credentials and sync directory,Resolved
+TKT0992,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved
+TKT0993,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0994,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0995,Software,Medium,Excel crashes when opening files,Perform Office repair,Resolved
+TKT0996,VPN,High,Cannot connect to VPN,Reset VPN credentials and sync directory,Resolved
+TKT0997,Hardware,Low,Laptop running very slowly,Clear temp files and update drivers,Resolved
+TKT0998,Software,Medium,Teams crashes on startup,Reinstall Teams,Resolved
+TKT0999,Email,Medium,Outlook not syncing emails,Recreate Outlook profile,Resolved
+TKT1000,Email,Medium,Shared mailbox missing,Readd mailbox permissions,Resolved

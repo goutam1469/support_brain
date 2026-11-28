@@ -1,0 +1,6 @@
+pydantic
+scikit-learn
+numpy
+pandas
+google-genai
+python-dotenv
