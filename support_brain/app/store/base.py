@@ -18,6 +18,7 @@ class Fix(BaseModel):
     category: str
     issue_description: str
     resolution: str
+    verified_by: str = "unverified"
     created_at: datetime = Field(default_factory=datetime.now)
 
 class Hit(BaseModel):
