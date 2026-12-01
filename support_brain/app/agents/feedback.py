@@ -1,11 +1,12 @@
 '''
 this agent returns the feedback of the resolver agent.
-if approved, then the answer came from memory; there is nothing new to store
-so logs the trace entry : "fix_confirmed" and stops.
-However, if approved on fresh answer, build a Fix from the ticket and the answer,
-with verified_by="human" and call `store.write_fix()`
-if there's a correction, saves the corrected resolution as the new Fix instead,
-and logs a "human_correction" trace with the old and new answers (as strings)
+if there's a correction, it always wins: saves the corrected resolution as
+the new Fix and logs "human_correction" with the old and new answers.
+elif approved on a memory answer: nothing new to store, logs "fix_confirmed".
+elif approved on a fresh answer: builds a Fix from the ticket and the answer
+with verified_by="human", calls `store.write_fix()` and logs "fix_written".
+else: logs "fix_rejected".
+returns the id of the saved fix, or None if nothing was saved.
 '''
 
 from app.store.base import ContextStore, Fix
@@ -19,28 +20,8 @@ def record_outcome(
         store: ContextStore,
         approved: bool,
         correction: str | None=None
-):
-    if approved :
-        if resolver_result.source == "memory":
-            store.log_trace(
-                ticket_id,
-                "fix_confirmed",{}
-            )
-        else:
-            fix = Fix(
-                ticket_id = ticket_id,
-                category = category,
-                issue_description = ticket_text,
-                resolution = resolver_result.answer,
-                verified_by = "human",
-            )
-            store.write_fix(fix)
-            store.log_trace(
-                ticket_id,
-                "approved_by_human",
-                {"fix_id": fix.ticket_id},
-            )
-    elif correction:
+) -> str | None:
+    if correction:
         new_fix = Fix(
             ticket_id = ticket_id,
             category = category,
@@ -51,11 +32,43 @@ def record_outcome(
         store.write_fix(new_fix)
         store.log_trace(
             ticket_id,
-            "corrected_by_human",
-            {"fix_id": new_fix.ticket_id}
+            "human_correction",
+            {
+                "old_answer": resolver_result.answer,
+                "new_answer": correction,
+                "replaced_fix_id": resolver_result.used_fix_id,
+            },
         )
-    else :
         store.log_trace(
             ticket_id,
-            "rejected",{}
+            "fix_written",
+            {"fix_id": new_fix.ticket_id, "reason": "correction"},
         )
+        return new_fix.ticket_id
+
+    if approved:
+        if resolver_result.source == "memory":
+            store.log_trace(
+                ticket_id,
+                "fix_confirmed",
+                {"fix_id": resolver_result.used_fix_id},
+            )
+            return None
+
+        fix = Fix(
+            ticket_id = ticket_id,
+            category = category,
+            issue_description = ticket_text,
+            resolution = resolver_result.answer,
+            verified_by = "human",
+        )
+        store.write_fix(fix)
+        store.log_trace(
+            ticket_id,
+            "fix_written",
+            {"fix_id": fix.ticket_id, "reason": "approved_fresh"},
+        )
+        return fix.ticket_id
+
+    store.log_trace(ticket_id, "fix_rejected", {})
+    return None
