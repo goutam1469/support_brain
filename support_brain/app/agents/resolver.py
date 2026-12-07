@@ -16,7 +16,7 @@ from pathlib import Path
 
 load_dotenv()
 
-api_key = os.getenv("API_KEY")
+api_key = os.getenv("GEMINI_API_KEY")
 model = "gemini-3.5"
 client = genai.Client(api_key=api_key)
 PROMPT_PATH = Path(__file__).parent.parent / "prompts" / "resolver.txt"
